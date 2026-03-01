@@ -1,0 +1,47 @@
+name: app_tourism
+description: "A new Flutter project."
+publish_to: 'none' 
+
+
+version: 1.0.0+2
+
+environment:
+  sdk: ^3.10.4
+
+  
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  video_player: ^2.8.1
+  photo_view: ^0.15.0
+  audioplayers: ^6.5.1
+  geolocator: ^10.1.0
+  google_maps_flutter: ^2.5.0
+  url_launcher: ^6.2.1
+  camera: ^0.11.2+2  
+  path_provider: ^2.0.15
+  path: ^1.8.3 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/petra.jpg
+    - assets/images/dead_sea.jpg
+    - assets/images/jerash.jpg
+    - assets/images/wadi_rum.jpg
+    - assets/images/amman_citadel.jpg
+    - assets/video/intro.mp4
+    - assets/images/logo.jpg
+    - assets/video/jordan.mp4 
+    - assets/audio/loss.mp3
+    - assets/audio/success.mp3
+    - assets/audio/rating (2).mp3
+  
